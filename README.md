@@ -1,9 +1,9 @@
-# GitHub Light for Orca
+# GitHub Light (Primer) for Orca
 
 A light application theme based on GitHub's default light palette (Primer), with matching
 terminal colors.
 
-Select **GitHub Light** in Appearance settings for the app and in terminal theme settings
+Select **GitHub Light (Primer)** in Appearance settings for the app and in terminal theme settings
 for matching ANSI colors. Includes syntax colors for source files and Markdown.
 
 The page and the editor are white (`#ffffff`). Cards, muted surfaces and the sidebar are
@@ -28,7 +28,7 @@ The repository is the source. It is not in the community catalog until both of t
 land on the default branch's release commit:
 
 ```sh
-git tag -a v1.0.0 -m v1.0.0 && git push origin v1.0.0
+git tag -a v1.0.1 -m v1.0.1 && git push origin v1.0.1
 gh repo edit albuquerquesz/orca-github-light-theme --add-topic orca-plugin
 ```
 

@@ -1,8 +1,8 @@
 {
   "manifestVersion": 2,
   "id": "github-light-theme",
-  "name": "GitHub Light for Orca",
-  "version": "1.0.0",
+  "name": "GitHub Light (Primer) for Orca",
+  "version": "1.0.1",
   "execution": "data",
   "description": "A GitHub Light theme for Orca with the Primer light palette and matching terminal colors.",
   "license": "MIT",
@@ -14,14 +14,14 @@
     "themes": [
       {
         "id": "github-light",
-        "title": "GitHub Light",
+        "title": "GitHub Light (Primer)",
         "path": "themes/github-light.json"
       }
     ],
     "terminalThemes": [
       {
         "id": "github-light",
-        "title": "GitHub Light",
+        "title": "GitHub Light (Primer)",
         "path": "terminal/github-light.json"
       }
     ]
