@@ -22,19 +22,18 @@ not this theme's syntax list, so those snippets keep that built-in coloring.
 The terminal uses GitHub's light ANSI set. Bright white (`#8c959f`) is GitHub's own value
 and is low contrast on a white background by design.
 
-## Release
+## Install
 
-The repository is the source. It is not in the community catalog until both of these
-land on the default branch's release commit:
+This theme is listed in the Orca community catalog. Install it from the plugin page:
+https://www.onorca.dev/plugins/albuquerquesz/orca-github-light-theme
 
-```sh
-git tag -a v1.0.1 -m v1.0.1 && git push origin v1.0.1
-gh repo edit albuquerquesz/orca-github-light-theme --add-topic orca-plugin
-```
+Then select the theme in Appearance settings and in the terminal theme settings.
 
-The tag must match `version` in `orca-plugin.json`. Bump the version before tagging
-again. The listing will be at
-https://www.onorca.dev/plugins/albuquerquesz/orca-github-light-theme.
+The source of the colors is `themes/*.json` and `terminal/*.json`. The hex values in
+this README are for reference only.
+
+Maintainer note: the release tag is an annotated `vX.Y.Z` that matches `version` in
+`orca-plugin.json`. Create a new tag for each version and never move an existing tag.
 
 ## Attribution
 
